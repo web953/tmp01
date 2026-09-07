@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "novamira-dbd-pushlab-it": {
+      "type": "http",
+      "url": "https://dbd.pushlab.it/wp-json/mcp/novamira-oauth"
+    }
+  }
+}
