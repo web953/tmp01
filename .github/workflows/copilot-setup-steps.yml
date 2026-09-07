@@ -13,6 +13,7 @@ jobs:
   copilot-setup-steps:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions: {}
     steps:
       - name: Install Novamira CLI
         run: curl -fsSL https://raw.githubusercontent.com/use-novamira/novamira-cli/main/install.sh | env NOVAMIRA_AGENT='github-copilot' sh
